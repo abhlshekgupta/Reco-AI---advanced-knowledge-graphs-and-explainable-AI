@@ -8,17 +8,10 @@ This project implements a **Knowledge Graph-based Recommendation Engine** that l
 ---
 <br>
 
-<img width="1295" height="694" alt="Screenshot 2025-10-23 204627" src="https://github.com/user-attachments/assets/dff10f34-f3a8-4c60-b0d3-2592b932ccfe" />
-
-<img width="1361" height="902" alt="Screenshot 2025-10-23 204648" src="https://github.com/user-attachments/assets/4c631c59-5a76-42ef-8471-5e450ca35324" />
-
-<img width="1548" height="784" alt="Screenshot 2025-10-23 204735" src="https://github.com/user-attachments/assets/2599a5f1-6687-41fc-96cf-802028319885" />
-
-<img width="1250" height="899" alt="Screenshot 2025-10-23 204758" src="https://github.com/user-attachments/assets/ce775b22-f0c6-4b61-8e12-47df5b8db6aa" />
-
-<img width="905" height="912" alt="Screenshot 2025-10-23 204712" src="https://github.com/user-attachments/assets/3834f1fa-dd79-4e39-977a-44069fc7046e" />
-
-
+<img width="1442" height="785" alt="Screenshot 2026-07-16 185420" src="https://github.com/user-attachments/assets/7d9d2432-6bbf-4688-926e-131ce991de71" />
+<img width="1201" height="855" alt="Screenshot 2026-07-16 185437" src="https://github.com/user-attachments/assets/6661b227-e770-4608-8db5-8eb55dfde3ed" />
+<img width="924" height="722" alt="Screenshot 2026-07-16 185534" src="https://github.com/user-attachments/assets/79caa4d3-32c8-45a4-8670-5637c00b8bf2" />
+<img width="909" height="773" alt="Screenshot 2026-07-16 185518" src="https://github.com/user-attachments/assets/b5710837-df40-40ff-9b5e-284ec9b6f468" />
 
 <br>
 ---
